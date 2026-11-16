@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, Download } from "lucide-react";
 import HeroPortrait from "./HeroPortrait";
 import { HeroMetadataLeft, HeroMetadataRight } from "./HeroMetadata";
 
@@ -103,14 +103,17 @@ export default function HeroSection({
                   <ArrowDown className="w-4 h-4 text-[#B5B0A6] group-hover:text-[#FF510B] transition-transform duration-200 group-hover:translate-y-1" />
                 </a>
 
-                {/* Secondary CTA Button */}
+                {/* Secondary CTA Button: Resume Download */}
                 <a
-                  href="#contact"
-                  onClick={(e) => handleScrollTo(e, "#contact")}
-                  className="group inline-flex items-center gap-1.5 font-sans text-[clamp(13px,0.95vw,15px)] text-[#F4F0E9] hover:text-[#FF510B] pb-1 border-b-2 border-[#FF510B]/70 hover:border-[#FF510B] transition-all duration-200"
+                  href="/resume.pdf"
+                  download="Omkar_More_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1.5 font-sans text-[clamp(13px,0.95vw,15px)] text-[#F4F0E9] hover:text-[#FF510B] pb-1 border-b-2 border-[#FF510B]/70 hover:border-[#FF510B] transition-all duration-200 cursor-pointer"
+                  aria-label="Download Omkar More Resume (PDF)"
                 >
-                  <span>Let&apos;s connect</span>
-                  <ArrowUpRight className="w-4 h-4 text-[#FF510B] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <span>Resume</span>
+                  <Download className="w-3.5 h-3.5 text-[#FF510B] transition-transform duration-200 group-hover:translate-y-0.5" />
                 </a>
               </div>
             </div>
@@ -154,11 +157,7 @@ export default function HeroSection({
             ))}
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0">
-            <span>2026</span>
-            <span className="hidden sm:inline">PORTFOLIO</span>
-            <span className="text-[#FF510B] font-bold">—</span>
-          </div>
+          <div className="w-4 shrink-0" aria-hidden="true" />
         </div>
       </div>
     </section>

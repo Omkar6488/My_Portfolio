@@ -102,13 +102,13 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
             })}
           </ul>
 
-          {/* CTA: Let's talk ↗ (Enhanced Prominent Orange Border) */}
+          {/* CTA: Let's connect ↗ (Enhanced Prominent Orange Border) */}
           <a
             href="#contact"
             onClick={(e) => handleScrollTo(e, "#contact")}
             className="group relative inline-flex items-center gap-1.5 px-[clamp(1.2rem,1.75vw,1.75rem)] py-[clamp(0.48rem,1vh,0.64rem)] rounded-full font-sans text-[clamp(12.5px,0.9vw,14px)] tracking-wide text-[#F4F0E9] bg-transparent border border-[#FF510B]/60 hover:border-[#FF510B] hover:bg-[#FF510B]/10 hover:shadow-[0_0_18px_rgba(255,81,11,0.3)] transition-all duration-300"
           >
-            <span>Let&apos;s talk</span>
+            <span>Let&apos;s connect</span>
             <ArrowUpRight className="w-3.5 h-3.5 text-[#F4F0E9] group-hover:text-[#FF510B] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
@@ -120,7 +120,7 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
             onClick={(e) => handleScrollTo(e, "#contact")}
             className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full font-sans text-xs tracking-wide text-[#F4F0E9] border border-[#FF510B]/60"
           >
-            <span>Talk</span>
+            <span>Connect</span>
             <ArrowUpRight className="w-3 h-3 text-[#FF510B]" />
           </a>
           <button
@@ -163,7 +163,7 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
             onClick={(e) => handleScrollTo(e, "#contact")}
             className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-sans text-sm tracking-wide text-[#F4F0E9] bg-[#111111] border border-[#FF510B]"
           >
-            <span>Let&apos;s talk</span>
+            <span>Let&apos;s connect</span>
             <ArrowUpRight className="w-4 h-4 text-[#FF510B]" />
           </a>
         </div>

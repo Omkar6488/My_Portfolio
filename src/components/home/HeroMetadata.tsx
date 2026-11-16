@@ -111,11 +111,8 @@ export function HeroMetadataRight({
         })}
       </div>
 
-      {/* Bottom Right */}
-      <div className="flex items-center gap-2 font-mono text-[clamp(11px,0.88vw,13px)] uppercase tracking-[0.22em] text-[#C2BEB5]">
-        <span>PORTFOLIO 2026</span>
-        <span className="text-[#FF510B] font-bold tracking-widest">—</span>
-      </div>
+      {/* Bottom Right Spacer (Preserves flexbox alignment) */}
+      <div className="h-4" aria-hidden="true" />
     </div>
   );
 }
