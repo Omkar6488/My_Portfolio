@@ -37,8 +37,8 @@ export default function HeroSection({
     >
       {/* Max-Width Layout Frame corresponding to 1862px specification */}
       <div className="relative w-full max-w-[1862px] mx-auto h-full flex flex-col justify-between flex-1 min-w-0">
-        {/* Intermediate Viewport (Tablet / Mobile / High Zoom) Top Metadata Bar */}
-        <div className="flex xl:hidden items-center justify-between py-1.5 text-[clamp(9.5px,0.85vw,11.5px)] font-mono tracking-wider sm:tracking-widest text-[#B5B0A6] border-b border-white/[0.05] mb-1 select-none w-full min-w-0">
+        {/* Intermediate Viewport (Tablet / Mobile) Top Metadata Bar — cleared below fixed Navbar */}
+        <div className="flex lg:hidden items-center justify-between py-1.5 mt-[clamp(4.25rem,7.5vh,5.25rem)] text-[clamp(9.5px,0.85vw,11.5px)] font-mono tracking-wider sm:tracking-widest text-[#B5B0A6] border-b border-white/[0.05] mb-1 select-none w-full min-w-0">
           <div className="flex items-center gap-2 min-w-0">
             <span className="w-1.5 h-1.5 rounded-full bg-[#FF510B] shrink-0 shadow-[0_0_6px_rgba(255,81,11,0.6)]" />
             <span className="truncate">
@@ -57,7 +57,7 @@ export default function HeroSection({
         {/* Main Central Stage flanked by Independently Positioned Left & Right Metadata */}
         <div className="relative w-full flex-1 flex flex-col items-center justify-start min-w-0">
           {/* Left Metadata Column (Pinned below navbar so it starts cleanly at ~y=110px) */}
-          <div className="hidden xl:flex absolute left-0 top-[clamp(5.25rem,9vh,7rem)] bottom-[clamp(1rem,2vh,2rem)] z-20 pointer-events-auto">
+          <div className="hidden lg:flex absolute left-0 top-[clamp(5.25rem,9vh,7rem)] bottom-[clamp(1rem,2vh,2rem)] z-20 pointer-events-auto">
             <HeroMetadataLeft />
           </div>
 
@@ -120,7 +120,7 @@ export default function HeroSection({
           </div>
 
           {/* Right Metadata Column (Pinned below navbar so it starts cleanly at ~y=110px) */}
-          <div className="hidden xl:flex absolute right-0 top-[clamp(5.25rem,9vh,7rem)] bottom-[clamp(1rem,2vh,2rem)] z-20 pointer-events-auto">
+          <div className="hidden lg:flex absolute right-0 top-[clamp(5.25rem,9vh,7rem)] bottom-[clamp(1rem,2vh,2rem)] z-20 pointer-events-auto">
             <HeroMetadataRight
               activeSection={activeSection}
               onNavigateSection={onNavigateSection}
@@ -129,7 +129,7 @@ export default function HeroSection({
         </div>
 
         {/* Intermediate & Mobile Viewport Bottom Metadata Bar */}
-        <div className="flex xl:hidden items-center justify-between pt-2.5 mt-1 border-t border-white/[0.05] text-[clamp(9.5px,0.85vw,11.5px)] font-mono tracking-wider sm:tracking-widest text-[#B5B0A6] select-none w-full min-w-0">
+        <div className="flex lg:hidden items-center justify-between pt-2.5 mt-1 border-t border-white/[0.05] text-[clamp(9.5px,0.85vw,11.5px)] font-mono tracking-wider sm:tracking-widest text-[#B5B0A6] select-none w-full min-w-0">
           <a
             href="#work"
             className="flex items-center gap-1.5 hover:text-[#F4F0E9] transition-colors shrink-0"
