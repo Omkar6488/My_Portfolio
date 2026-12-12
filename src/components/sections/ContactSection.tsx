@@ -13,6 +13,7 @@ export default function ContactSection() {
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
+  const [gmailUrl, setGmailUrl] = useState<string>("");
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -22,13 +23,14 @@ export default function ContactSection() {
     const body = encodeURIComponent(
       `Name: ${formState.name}\nEmail: ${formState.email}\n\n${formState.message}`
     );
+
+    setGmailUrl(
+      `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personal.email)}&su=${subject}&body=${body}`
+    );
     window.location.href = `mailto:${personal.email}?subject=${subject}&body=${body}`;
 
     setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormState({ name: "", email: "", subject: "", message: "" });
-    }, 4000);
+    setFormState({ name: "", email: "", subject: "", message: "" });
   };
 
   const handleCopyEmail = () => {
@@ -180,16 +182,34 @@ export default function ContactSection() {
             </p>
 
             {submitted ? (
-              <div className="py-12 text-center space-y-4">
+              <div className="py-10 text-center space-y-4">
                 <div className="w-12 h-12 rounded-full bg-[#FF510B]/20 text-[#FF510B] border border-[#FF510B] flex items-center justify-center mx-auto">
                   <Check className="w-6 h-6" />
                 </div>
                 <h4 className="font-serif text-xl sm:text-2xl text-[#F4F0E9]">
                   Transmission Dispatched
                 </h4>
-                <p className="text-xs sm:text-sm text-[#A7A7A7] max-w-sm mx-auto">
-                  Thank you for reaching out. I will review your message and respond promptly.
+                <p className="text-xs sm:text-sm text-[#A7A7A7] max-w-md mx-auto">
+                  Your default email app should open with the draft ready. If nothing opened, use Gmail directly in your browser:
                 </p>
+                <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <a
+                    href={gmailUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full font-mono text-xs uppercase tracking-wider text-white bg-[#FF510B] hover:bg-[#ff682b] transition-colors"
+                  >
+                    <span>Open in Gmail</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => setSubmitted(false)}
+                    className="px-4 py-2.5 rounded-full font-mono text-xs uppercase tracking-wider text-[#A7A7A7] hover:text-[#F4F0E9] border border-white/[0.1] hover:border-white/[0.25] transition-colors"
+                  >
+                    Send Another
+                  </button>
+                </div>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
