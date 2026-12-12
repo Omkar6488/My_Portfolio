@@ -111,15 +111,15 @@ export default function ExperienceSection() {
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
-                    <span className="font-mono text-[10px] uppercase text-[#FF510B] tracking-wider block">
+                    <span className="font-mono text-xs font-medium uppercase text-[#FF510B] tracking-widest block">
                       {cert.date}
                     </span>
-                    <h5 className="font-serif font-bold text-base sm:text-lg text-[#F4F0E9] mt-1 leading-snug">
+                    <h5 className="font-serif font-bold text-base sm:text-lg text-[#F4F0E9] mt-1.5 leading-snug">
                       {cert.title}
                     </h5>
                   </div>
                 </div>
-                <p className="font-mono text-[11px] text-[#777] mt-2">
+                <p className="font-mono text-xs sm:text-sm text-[#C4C0B8] mt-2.5">
                   {cert.issuer}
                 </p>
               </div>
