@@ -144,14 +144,14 @@ export default function SkillsSection() {
         </div>
 
         {/* Live Selected Node Inspector */}
-        <div className="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#0e0e0e] border border-[#FF510B]/30 min-w-0">
+        <div className="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#0e0e0e] border border-[#FF510B]/30 min-w-0 max-w-full overflow-hidden">
           <Code2 className="w-4 h-4 text-[#FF510B] shrink-0" />
-          <div className="min-w-0 font-mono text-xs">
-            <span className="text-[#FF510B] font-semibold uppercase">
+          <div className="min-w-0 flex-1 flex flex-wrap items-baseline gap-x-2 gap-y-0.5 font-mono text-xs leading-snug">
+            <span className="text-[#FF510B] font-semibold uppercase whitespace-nowrap shrink-0">
               [{selectedNode.symbol}] {selectedNode.name}
             </span>
-            <span className="text-[#666] mx-2 hidden sm:inline">→</span>
-            <span className="text-[#C4C0B8] block sm:inline truncate">
+            <span className="text-[#666] hidden sm:inline shrink-0">→</span>
+            <span className="text-[#C4C0B8] min-w-0 break-words">
               {selectedNode.appliedIn}
             </span>
           </div>
