@@ -55,6 +55,7 @@ export interface PortfolioData {
     socials: {
       github: string;
       linkedin: string;
+      leetcode: string;
       handle: string;
     };
   };
@@ -90,6 +91,7 @@ export const portfolioData: PortfolioData = {
     socials: {
       github: "https://github.com/Omkar6488",
       linkedin: "https://www.linkedin.com/in/omkarmore01",
+      leetcode: "https://leetcode.com/u/omkarmore_01/",
       handle: "omkarmore_01",
     },
   },

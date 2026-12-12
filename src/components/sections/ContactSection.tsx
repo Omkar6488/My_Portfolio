@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Download, ArrowUpRight, Github, Linkedin, Send, Check } from "lucide-react";
+import { Download, ArrowUpRight, Github, Linkedin, Code2, Send, Check } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 
 export default function ContactSection() {
@@ -126,12 +126,12 @@ export default function ContactSection() {
           </div>
 
           {/* Social Presence Links */}
-          <div className="flex items-center gap-3 pt-1">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
             <a
               href={personal.socials.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 p-3.5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-white/[0.2] flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider text-[#C4C0B8] hover:text-white transition-colors min-w-0"
+              className="p-3.5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-white/[0.2] flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider text-[#C4C0B8] hover:text-white transition-colors min-w-0"
             >
               <Github className="w-4 h-4 shrink-0" />
               <span className="truncate">GitHub</span>
@@ -142,10 +142,21 @@ export default function ContactSection() {
               href={personal.socials.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 p-3.5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-white/[0.2] flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider text-[#C4C0B8] hover:text-white transition-colors min-w-0"
+              className="p-3.5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-white/[0.2] flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider text-[#C4C0B8] hover:text-white transition-colors min-w-0"
             >
               <Linkedin className="w-4 h-4 shrink-0" />
               <span className="truncate">LinkedIn</span>
+              <ArrowUpRight className="w-3 h-3 text-[#FF510B] shrink-0" />
+            </a>
+
+            <a
+              href={personal.socials.leetcode}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-3.5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-white/[0.2] flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-wider text-[#C4C0B8] hover:text-white transition-colors min-w-0"
+            >
+              <Code2 className="w-4 h-4 shrink-0" />
+              <span className="truncate">LeetCode</span>
               <ArrowUpRight className="w-3 h-3 text-[#FF510B] shrink-0" />
             </a>
           </div>
