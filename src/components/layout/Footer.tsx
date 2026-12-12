@@ -11,8 +11,7 @@ export default function Footer() {
     <footer className="relative w-full max-w-[1862px] mx-auto px-[clamp(1rem,3vw,3.5rem)] py-[clamp(1.75rem,3.5vh,2.5rem)] border-t border-white/[0.06] text-[#777] font-mono text-[clamp(10px,0.8vw,11.5px)] tracking-wider select-none">
       <div className="flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6">
         {/* Left: Copyright */}
-        <div className="flex items-center gap-2 text-center md:text-left">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#FF510B] shrink-0" />
+        <div className="flex items-center text-center md:text-left">
           <span>© 2026 OMKAR MORE. ALL RIGHTS RESERVED.</span>
         </div>
 
