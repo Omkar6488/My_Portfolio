@@ -121,11 +121,6 @@ export default function AchievementsSection() {
                   {item.organizer}
                 </p>
               </div>
-
-              <div className="pt-5 mt-6 border-t border-white/[0.06] flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-[#777]">
-                <span>VERIFIED PLACEMENT</span>
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FF510B]/80" />
-              </div>
             </article>
           );
         })}
@@ -157,11 +152,6 @@ export default function AchievementsSection() {
                 <p className="font-sans text-sm text-[#C4C0B8] mt-2.5 leading-relaxed">
                   {item.organizer}
                 </p>
-              </div>
-
-              <div className="pt-4 mt-5 border-t border-white/[0.06] flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-[#777]">
-                <span>{meta.badge}</span>
-                <span className="w-1.5 h-1.5 rounded-full bg-[#FF510B]/70" />
               </div>
             </article>
           );
