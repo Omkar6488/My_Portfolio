@@ -3,8 +3,7 @@
 import { useEffect, useRef } from "react";
 
 export default function CustomCursor() {
-  const dotRef = useRef<HTMLDivElement>(null);
-  const ringRef = useRef<HTMLDivElement>(null);
+  const arrowRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -16,37 +15,28 @@ export default function CustomCursor() {
 
     if (!isFinePointer || prefersReducedMotion) return;
 
-    const dot = dotRef.current;
-    const ring = ringRef.current;
-    if (!dot || !ring) return;
+    const arrow = arrowRef.current;
+    if (!arrow) return;
 
     document.documentElement.classList.add("has-custom-cursor");
 
     let mouseX = -100;
     let mouseY = -100;
-    let ringX = -100;
-    let ringY = -100;
     let isVisible = false;
     let isHoveringInteractive = false;
     let isHoveringText = false;
     let isPressed = false;
     let rafId = 0;
 
-    const updateVisibility = () => {
-      const opacity = !isVisible || isHoveringText ? "0" : "1";
-      dot.style.opacity = opacity;
-      ring.style.opacity = opacity;
+    const updateState = () => {
+      arrow.style.opacity = !isVisible || isHoveringText ? "0" : "1";
+      arrow.dataset.interactive = isHoveringInteractive ? "true" : "false";
     };
 
     const onMouseMove = (e: MouseEvent) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
-      if (!isVisible) {
-        isVisible = true;
-        ringX = mouseX;
-        ringY = mouseY;
-        updateVisibility();
-      }
+      if (!isVisible) isVisible = true;
 
       const target = e.target as HTMLElement | null;
       if (target) {
@@ -54,8 +44,8 @@ export default function CustomCursor() {
         isHoveringInteractive = Boolean(
           target.closest("a, button, [role='button'], summary")
         );
-        updateVisibility();
       }
+      updateState();
     };
 
     const onMouseDown = () => {
@@ -68,27 +58,12 @@ export default function CustomCursor() {
 
     const onMouseLeave = () => {
       isVisible = false;
-      updateVisibility();
+      updateState();
     };
 
     const render = () => {
-      ringX += (mouseX - ringX) * 0.16;
-      ringY += (mouseY - ringY) * 0.16;
-
-      const dotScale = isPressed ? 0.75 : isHoveringInteractive ? 0.65 : 1;
-      const ringScale = isPressed ? 0.85 : isHoveringInteractive ? 1.55 : 1;
-
-      dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%) scale(${dotScale})`;
-      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%) scale(${ringScale})`;
-
-      if (isHoveringInteractive) {
-        ring.style.borderColor = "rgba(255, 81, 11, 0.85)";
-        ring.style.backgroundColor = "rgba(255, 81, 11, 0.08)";
-      } else {
-        ring.style.borderColor = "rgba(244, 240, 233, 0.4)";
-        ring.style.backgroundColor = "transparent";
-      }
-
+      const scale = isPressed ? 0.9 : isHoveringInteractive ? 1.12 : 1;
+      arrow.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) scale(${scale})`;
       rafId = window.requestAnimationFrame(render);
     };
 
@@ -109,19 +84,28 @@ export default function CustomCursor() {
   }, []);
 
   return (
-    <>
-      {/* Outer Trailing Ring */}
-      <div
-        ref={ringRef}
-        aria-hidden="true"
-        className="pointer-events-none fixed top-0 left-0 z-[9998] w-8 h-8 rounded-full border opacity-0 transition-[opacity,border-color,background-color] duration-200 will-change-transform hidden md:block"
-      />
-      {/* Inner Precision Dot */}
-      <div
-        ref={dotRef}
-        aria-hidden="true"
-        className="pointer-events-none fixed top-0 left-0 z-[9999] w-1.5 h-1.5 rounded-full bg-[#FF510B] shadow-[0_0_10px_rgba(255,81,11,0.8)] opacity-0 transition-opacity duration-150 will-change-transform hidden md:block"
-      />
-    </>
+    <div
+      ref={arrowRef}
+      aria-hidden="true"
+      data-interactive="false"
+      className="group pointer-events-none fixed top-0 left-0 z-[9999] opacity-0 transition-opacity duration-150 will-change-transform hidden md:block"
+      style={{ transformOrigin: "2px 2px" }}
+    >
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        className="drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] group-data-[interactive=true]:drop-shadow-[0_0_10px_rgba(255,81,11,0.75)] transition-all duration-150"
+      >
+        <path
+          d="M3 2.5L19.5 11.2L11.8 13.4L8.6 20.5L3 2.5Z"
+          className="fill-[#0B0B0B] stroke-[#FF510B] group-data-[interactive=true]:fill-[#FF510B] group-data-[interactive=true]:stroke-[#F4F0E9] transition-colors duration-150"
+          strokeWidth="1.6"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </div>
   );
 }
