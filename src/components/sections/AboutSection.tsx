@@ -33,7 +33,7 @@ export default function AboutSection() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)] items-stretch">
         {/* Left Column: Personal Narrative & Engineering Principles */}
         <div className="lg:col-span-6 flex flex-col justify-between gap-8 min-w-0">
-          <div className="space-y-5 font-sans text-sm sm:text-base md:text-lg text-[#C4C0B8] leading-relaxed">
+          <div className="space-y-5 font-sans text-sm sm:text-base md:text-lg text-[#C4C0B8] leading-relaxed text-pretty">
             <blockquote className="border-l-2 border-[#FF510B] pl-4 sm:pl-5 py-1 space-y-2">
               <span className="block font-mono text-xs sm:text-sm tracking-[0.18em] text-[#FF510B] uppercase">
                 योगः कर्मसु कौशलम् · YOGAḤ KARMASU KAUŚALAM
@@ -43,7 +43,7 @@ export default function AboutSection() {
               </p>
             </blockquote>
             <p>
-              Growing up in Nashik—a city where centuries-old heritage meets modern engineering—shaped how I think about building. I am a Computer Science &amp; Design undergraduate at K.K. Wagh Institute of Engineering Education and Research, maintaining an <span className="text-[#FF510B] font-mono font-medium">8.70 CGPA</span>, with a focus on graph-based retrieval systems (GraphRAG), distributed web architectures, and interactive digital products.
+              Growing up in Nashik—a city where centuries-old heritage meets modern engineering—shaped how I think about building. I am a Computer Science &amp; Design undergraduate at K.K. Wagh Institute of Engineering Education and Research, maintaining an <span className="text-[#FF510B] font-mono font-medium whitespace-nowrap">8.70 CGPA</span>, with a focus on graph-based retrieval systems (GraphRAG), distributed web architectures, and interactive digital products.
             </p>
             <p>
               Inspired by the Indian ethos of <span className="text-[#F4F0E9] font-medium">Shilpa</span> (craft) and <span className="text-[#F4F0E9] font-medium">Sūtra</span> (connected knowledge), I treat engineering as both an analytical discipline and a creative art—from building core gameplay systems in C# (Unity) at Anstric Games to modeling legal graphs in Neo4j and shipping full-stack renewable energy platforms.
