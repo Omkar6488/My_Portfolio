@@ -30,9 +30,9 @@ export default function AboutSection() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)]">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)] items-stretch">
         {/* Left Column: Personal Narrative & Engineering Principles */}
-        <div className="lg:col-span-6 space-y-8 min-w-0">
+        <div className="lg:col-span-6 flex flex-col justify-between gap-8 min-w-0">
           <div className="space-y-5 font-sans text-sm sm:text-base md:text-lg text-[#C4C0B8] leading-relaxed">
             <blockquote className="border-l-2 border-[#FF510B] pl-4 sm:pl-5 py-1 space-y-2">
               <span className="block font-mono text-xs sm:text-sm tracking-[0.18em] text-[#FF510B] uppercase">
@@ -77,7 +77,7 @@ export default function AboutSection() {
         </div>
 
         {/* Right Column: Education & Co-Curricular Track */}
-        <div className="lg:col-span-6 space-y-8 min-w-0">
+        <div className="lg:col-span-6 flex flex-col gap-8 min-w-0">
           {/* Education Block */}
           <div>
             <div className="flex items-center gap-2 mb-5">
@@ -111,7 +111,7 @@ export default function AboutSection() {
           </div>
 
           {/* Leadership & Activities */}
-          <div>
+          <div className="flex-1 flex flex-col">
             <div className="flex items-center gap-2 mb-5">
               <Users className="w-5 h-5 text-[#FF510B] shrink-0" />
               <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-[#F4F0E9]">
@@ -119,11 +119,11 @@ export default function AboutSection() {
               </h3>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-4">
               {leadership.map((item, idx) => (
                 <div
                   key={idx}
-                  className="p-4 rounded-xl bg-[#0e0e0e] border border-white/[0.06] min-w-0"
+                  className="p-5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] flex flex-col justify-center min-w-0 h-full"
                 >
                   <span className="font-mono text-xs font-medium uppercase text-[#FF510B] tracking-wider block">
                     {item.period}
