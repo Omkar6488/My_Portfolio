@@ -97,7 +97,7 @@ export default function AboutSection() {
                     <span className="font-serif font-bold text-base sm:text-lg text-[#F4F0E9]">
                       {edu.degree}
                     </span>
-                    <span className="font-mono text-sm sm:text-base text-[#FF510B] font-bold shrink-0">
+                    <span className="font-mono text-xs sm:text-sm text-[#FF510B] font-semibold shrink-0">
                       {edu.score}
                     </span>
                   </div>
