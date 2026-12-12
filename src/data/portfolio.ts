@@ -105,13 +105,13 @@ export const portfolioData: PortfolioData = {
     {
       institution: "G.E.S. H.A.L. High School & Jr College, Nashik",
       degree: "Maharashtra State Board of Higher Secondary Education (12th)",
-      period: "2020 – 2021",
+      period: "2022 – 2023",
       score: "84.67%",
     },
     {
       institution: "Santosh Shramik Madyamik Vidyalaya, Babhulgaon, Nashik",
       degree: "Maharashtra State Board (10th)",
-      period: "2022 – 2023",
+      period: "2020 – 2021",
       score: "89.80%",
     },
   ],
