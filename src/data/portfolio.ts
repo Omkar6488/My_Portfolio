@@ -120,7 +120,7 @@ export const portfolioData: PortfolioData = {
       role: "Game Developer Intern",
       company: "Anstric Games Private Limited",
       location: "Hybrid",
-      period: "Feb 2026 – Aug 2027",
+      period: "Feb 2026 – Aug 2026",
       type: "Internship",
       bullets: [
         "Collaborated within a cross-functional engineering and design team on the organization's main flagship game, contributing to core production milestones.",
