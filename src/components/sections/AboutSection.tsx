@@ -101,7 +101,7 @@ export default function AboutSection() {
                       {edu.score}
                     </span>
                   </div>
-                  <p className="text-sm text-[#D4D0C8] leading-snug">{edu.institution}</p>
+                  <p className="text-xs text-[#D4D0C8] leading-snug">{edu.institution}</p>
                   <p className="font-mono text-xs sm:text-sm text-[#B5B0A6] mt-2">
                     {edu.period}
                   </p>
