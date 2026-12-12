@@ -11,6 +11,7 @@ import ExperienceSection from "@/components/sections/ExperienceSection";
 import AchievementsSection from "@/components/sections/AchievementsSection";
 import ContactSection from "@/components/sections/ContactSection";
 import Footer from "@/components/layout/Footer";
+import CustomCursor from "@/components/ui/CustomCursor";
 import { useActiveSection } from "@/hooks/useActiveSection";
 
 export default function Home() {
@@ -33,6 +34,9 @@ export default function Home() {
   return (
     <SmoothScroll>
       <div className="relative min-h-screen bg-[#080808] text-[#F4F0E9] selection:bg-[#FF510B]/30 selection:text-white overflow-x-hidden">
+        {/* Desktop Custom Editorial Cursor */}
+        <CustomCursor />
+
         {/* Subtle Ambient Grid & Noise Atmosphere */}
         <GridOverlay />
 

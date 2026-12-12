@@ -19,7 +19,6 @@
 html {
   background-color: var(--background);
   color: var(--primary-text);
-  scroll-behavior: smooth;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -63,4 +62,20 @@ body {
 /* Editorial Heading Drop Shadow */
 .editorial-shadow {
   text-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* Custom Cursor (Active only on desktop fine-pointer devices) */
+@media (min-width: 768px) {
+  html.has-custom-cursor,
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button {
+    cursor: none !important;
+  }
+
+  html.has-custom-cursor input,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor select {
+    cursor: text !important;
+  }
 }
