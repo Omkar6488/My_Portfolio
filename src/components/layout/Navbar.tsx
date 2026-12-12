@@ -66,11 +66,10 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
         <a
           href="#hero"
           onClick={(e) => handleScrollTo(e, "#hero")}
-          className="group flex items-baseline gap-0.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#FF510B] rounded-full py-0.5"
+          className="group inline-flex items-baseline gap-2.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#FF510B] rounded-full py-0.5 font-serif text-[clamp(1.25rem,1.6vw,1.55rem)] font-semibold tracking-[0.03em] text-[#F4F0E9] transition-transform duration-200 group-hover:scale-[1.01]"
         >
-          <span className="font-serif text-[clamp(1.3rem,1.65vw,1.6rem)] font-medium tracking-tight text-[#F4F0E9] transition-transform duration-200 group-hover:scale-[1.01]">
-            Omkar More
-          </span>
+          <span>Omkar</span>
+          <span>More</span>
         </a>
 
         {/* Desktop Links (Visible on lg+ displays, reflows to menu when space is restricted) */}
