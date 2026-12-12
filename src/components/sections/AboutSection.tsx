@@ -93,16 +93,16 @@ export default function AboutSection() {
                   key={idx}
                   className="p-[clamp(1rem,2vw,1.25rem)] rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-white/[0.15] transition-colors min-w-0"
                 >
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                    <span className="font-serif text-base sm:text-lg text-[#F4F0E9]">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 mb-2">
+                    <span className="font-serif font-bold text-base sm:text-lg text-[#F4F0E9]">
                       {edu.degree}
                     </span>
-                    <span className="font-mono text-xs text-[#FF510B] font-medium shrink-0">
+                    <span className="font-mono text-sm sm:text-base text-[#FF510B] font-bold shrink-0">
                       {edu.score}
                     </span>
                   </div>
-                  <p className="text-xs text-[#A7A7A7]">{edu.institution}</p>
-                  <p className="font-mono text-[11px] text-[#666] mt-2">
+                  <p className="text-sm text-[#D4D0C8] leading-snug">{edu.institution}</p>
+                  <p className="font-mono text-xs sm:text-sm text-[#B5B0A6] mt-2">
                     {edu.period}
                   </p>
                 </div>
@@ -125,13 +125,13 @@ export default function AboutSection() {
                   key={idx}
                   className="p-4 rounded-xl bg-[#0e0e0e] border border-white/[0.06] min-w-0"
                 >
-                  <span className="font-mono text-[10px] uppercase text-[#FF510B] tracking-wider block">
+                  <span className="font-mono text-xs font-medium uppercase text-[#FF510B] tracking-wider block">
                     {item.period}
                   </span>
-                  <p className="font-serif text-sm sm:text-base text-[#F4F0E9] mt-1">
+                  <p className="font-serif font-bold text-base text-[#F4F0E9] mt-1">
                     {item.role}
                   </p>
-                  <p className="text-xs text-[#888] mt-1">{item.organization}</p>
+                  <p className="text-xs sm:text-sm text-[#C4C0B8] mt-1">{item.organization}</p>
                 </div>
               ))}
             </div>
