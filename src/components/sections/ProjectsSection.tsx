@@ -2,6 +2,7 @@
 
 import { ArrowUpRight, Github, Network, Zap, Users, Compass } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
+import SpotlightCard from "@/components/ui/SpotlightCard";
 
 export default function ProjectsSection() {
   const { projects } = portfolioData;
@@ -46,9 +47,10 @@ export default function ProjectsSection() {
       {/* Projects Grid / Editorial Cards */}
       <div className="space-y-[clamp(1.5rem,3vw,3rem)]">
         {projects.map((project, idx) => (
-          <article
+          <SpotlightCard
+            as="article"
             key={project.title}
-            className="group relative bg-[#0e0e0e]/70 border border-white/[0.08] hover:border-[#FF510B]/50 rounded-2xl p-[clamp(1.25rem,2.5vw,2.75rem)] transition-all duration-300 backdrop-blur-sm hover:shadow-[0_12px_40px_rgba(0,0,0,0.7)]"
+            className="bg-[#0e0e0e]/70 border border-white/[0.08] hover:border-[#FF510B]/50 rounded-2xl p-[clamp(1.25rem,2.5vw,2.75rem)] transition-all duration-300 backdrop-blur-sm hover:shadow-[0_12px_40px_rgba(0,0,0,0.7)]"
           >
             {/* Top Bar inside card */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-6 border-b border-white/[0.06] gap-4">
@@ -152,7 +154,7 @@ export default function ProjectsSection() {
                 </div>
               </div>
             </div>
-          </article>
+          </SpotlightCard>
         ))}
       </div>
     </section>

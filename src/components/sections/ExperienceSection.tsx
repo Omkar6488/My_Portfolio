@@ -2,6 +2,7 @@
 
 import { Briefcase, ShieldCheck } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
+import SpotlightCard from "@/components/ui/SpotlightCard";
 
 export default function ExperienceSection() {
   const { experience, certifications } = portfolioData;
@@ -41,9 +42,9 @@ export default function ExperienceSection() {
           </div>
 
           {experience.map((exp, idx) => (
-            <div
+            <SpotlightCard
               key={idx}
-              className="flex-1 flex flex-col justify-between p-[clamp(1.25rem,2.5vw,2rem)] rounded-2xl bg-[#0e0e0e]/80 border border-white/[0.08] hover:border-[#FF510B]/50 transition-all duration-300 min-w-0"
+              className="flex-1 p-[clamp(1.25rem,2.5vw,2rem)] rounded-2xl bg-[#0e0e0e]/80 border border-white/[0.08] hover:border-[#FF510B]/50 transition-all duration-300 min-w-0"
             >
               <div>
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-5 border-b border-white/[0.06] gap-2">
@@ -90,7 +91,7 @@ export default function ExperienceSection() {
                   {exp.type}
                 </span>
               </div>
-            </div>
+            </SpotlightCard>
           ))}
         </div>
 
@@ -105,9 +106,9 @@ export default function ExperienceSection() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
             {certifications.map((cert, cIdx) => (
-              <div
+              <SpotlightCard
                 key={cIdx}
-                className="p-4 sm:p-5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-[#FF510B]/40 transition-colors flex flex-col justify-between min-w-0"
+                className="p-4 sm:p-5 rounded-xl bg-[#0e0e0e] border border-white/[0.06] hover:border-[#FF510B]/40 transition-colors min-w-0"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
@@ -122,7 +123,7 @@ export default function ExperienceSection() {
                 <p className="font-mono text-xs sm:text-sm text-[#C4C0B8] mt-2.5">
                   {cert.issuer}
                 </p>
-              </div>
+              </SpotlightCard>
             ))}
           </div>
         </div>

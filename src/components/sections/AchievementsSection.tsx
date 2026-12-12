@@ -2,6 +2,7 @@
 
 import { Trophy, Award, Sparkles, Compass, Gamepad2 } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
+import SpotlightCard from "@/components/ui/SpotlightCard";
 
 export default function AchievementsSection() {
   const { achievements } = portfolioData;
@@ -95,9 +96,10 @@ export default function AchievementsSection() {
         {featuredAchievements.map((item, idx) => {
           const meta = getAchievementMeta(idx);
           return (
-            <article
+            <SpotlightCard
+              as="article"
               key={item.title}
-              className="group relative bg-[#0e0e0e]/80 border border-white/[0.08] hover:border-[#FF510B]/50 rounded-2xl p-[clamp(1.5rem,2.5vw,2.25rem)] transition-all duration-300 backdrop-blur-sm hover:shadow-[0_12px_40px_rgba(0,0,0,0.7)] flex flex-col justify-between min-w-0"
+              className="bg-[#0e0e0e]/80 border border-white/[0.08] hover:border-[#FF510B]/50 rounded-2xl p-[clamp(1.5rem,2.5vw,2.25rem)] transition-all duration-300 backdrop-blur-sm hover:shadow-[0_12px_40px_rgba(0,0,0,0.7)] min-w-0"
             >
               <div>
                 <div className="flex items-center justify-between gap-3 mb-5">
@@ -121,7 +123,7 @@ export default function AchievementsSection() {
                   {item.organizer}
                 </p>
               </div>
-            </article>
+            </SpotlightCard>
           );
         })}
       </div>
@@ -132,9 +134,10 @@ export default function AchievementsSection() {
           const actualIdx = idx + 2;
           const meta = getAchievementMeta(actualIdx);
           return (
-            <article
+            <SpotlightCard
+              as="article"
               key={item.title}
-              className="group relative bg-[#0e0e0e]/70 border border-white/[0.08] hover:border-[#FF510B]/50 rounded-2xl p-[clamp(1.25rem,2vw,1.75rem)] transition-all duration-300 backdrop-blur-sm hover:shadow-[0_12px_40px_rgba(0,0,0,0.7)] flex flex-col justify-between min-w-0"
+              className="bg-[#0e0e0e]/70 border border-white/[0.08] hover:border-[#FF510B]/50 rounded-2xl p-[clamp(1.25rem,2vw,1.75rem)] transition-all duration-300 backdrop-blur-sm hover:shadow-[0_12px_40px_rgba(0,0,0,0.7)] min-w-0"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
@@ -153,7 +156,7 @@ export default function AchievementsSection() {
                   {item.organizer}
                 </p>
               </div>
-            </article>
+            </SpotlightCard>
           );
         })}
       </div>

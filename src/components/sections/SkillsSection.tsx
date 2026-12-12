@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Code2, Globe, Database, Brain, Cpu, BookOpen, Terminal } from "lucide-react";
+import { Code2, Globe, Database, Brain, Cpu, BookOpen, Terminal, LayoutGrid, Network } from "lucide-react";
+import SkillsKnowledgeGraph from "./SkillsKnowledgeGraph";
 
 type DomainKey = "all" | "ai" | "web" | "systems" | "data" | "core";
 
@@ -53,6 +54,7 @@ const DOMAINS: { key: DomainKey; label: string; icon: React.ReactNode }[] = [
 ];
 
 export default function SkillsSection() {
+  const [viewMode, setViewMode] = useState<"matrix" | "graph">("matrix");
   const [activeDomain, setActiveDomain] = useState<DomainKey>("all");
   const [selectedNode, setSelectedNode] = useState<SkillNode>(SKILL_NODES[0]);
 
@@ -75,10 +77,47 @@ export default function SkillsSection() {
             SKILLS &amp; ARCHITECTURAL MATRIX
           </h2>
         </div>
-        <p className="font-mono text-[clamp(11px,0.8vw,13px)] text-[#A7A7A7] uppercase tracking-[0.18em] max-w-sm">
-          Filter by domain or select any technology node to inspect where it ships in production.
-        </p>
+
+        {/* View Mode Switcher: Matrix View vs Knowledge Graph */}
+        <div className="flex flex-col sm:items-end gap-3">
+          <div className="inline-flex items-center p-1 rounded-full bg-[#0e0e0e] border border-white/[0.08] w-fit">
+            <button
+              type="button"
+              onClick={() => setViewMode("matrix")}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-mono text-[11px] uppercase tracking-wider transition-all ${
+                viewMode === "matrix"
+                  ? "bg-[#FF510B] text-white shadow-[0_0_14px_rgba(255,81,11,0.3)]"
+                  : "text-[#A7A7A7] hover:text-[#F4F0E9]"
+              }`}
+            >
+              <LayoutGrid className="w-3.5 h-3.5" />
+              <span>Matrix</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode("graph")}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-mono text-[11px] uppercase tracking-wider transition-all ${
+                viewMode === "graph"
+                  ? "bg-[#FF510B] text-white shadow-[0_0_14px_rgba(255,81,11,0.3)]"
+                  : "text-[#A7A7A7] hover:text-[#F4F0E9]"
+              }`}
+            >
+              <Network className="w-3.5 h-3.5" />
+              <span>Knowledge Graph</span>
+            </button>
+          </div>
+          <p className="font-mono text-[clamp(11px,0.8vw,13px)] text-[#A7A7A7] uppercase tracking-[0.18em] max-w-sm md:text-right">
+            {viewMode === "graph"
+              ? "Interactive Neo4j-style map linking shipped systems and core technologies."
+              : "Filter by domain or select any technology node to inspect where it ships."}
+          </p>
+        </div>
       </div>
+
+      {viewMode === "graph" ? (
+        <SkillsKnowledgeGraph />
+      ) : (
+        <>
 
       {/* Domain Filter Bar + Live Node Inspector */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
@@ -164,6 +203,8 @@ export default function SkillsSection() {
           );
         })}
       </div>
+        </>
+      )}
     </section>
   );
 }
