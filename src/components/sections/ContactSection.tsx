@@ -63,9 +63,9 @@ export default function ContactSection() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)]">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)] items-stretch">
         {/* Left Column: Direct Inquiries & Verification Details */}
-        <div className="lg:col-span-5 space-y-6 min-w-0">
+        <div className="lg:col-span-5 flex flex-col gap-5 min-w-0">
           {/* Email Card */}
           <div className="p-[clamp(1.25rem,2vw,1.75rem)] rounded-2xl bg-[#0e0e0e] border border-white/[0.08] hover:border-[#FF510B]/50 transition-colors min-w-0">
             <div className="flex items-center justify-between mb-3 gap-2">
@@ -169,11 +169,29 @@ export default function ContactSection() {
               <ArrowUpRight className="w-3 h-3 text-[#FF510B] shrink-0" />
             </a>
           </div>
+
+          {/* Availability & Response Status Card */}
+          <div className="flex-1 flex flex-col justify-center p-4 sm:p-5 rounded-2xl bg-[#0e0e0e] border border-white/[0.06] min-w-0">
+            <div className="flex items-center justify-between gap-2 mb-2">
+              <div className="flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
+                <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-emerald-400 font-medium">
+                  OPEN FOR OPPORTUNITIES
+                </span>
+              </div>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-[#777]">
+                2026 – 2027
+              </span>
+            </div>
+            <p className="font-sans text-xs sm:text-sm text-[#C4C0B8] leading-relaxed">
+              Full-stack engineering, GraphRAG / AI pipelines, and Unity game systems. Open to remote roles &amp; relocation — typically replies within 24 hours.
+            </p>
+          </div>
         </div>
 
         {/* Right Column: Interactive Editorial Dispatch Form */}
         <div className="lg:col-span-7 min-w-0">
-          <div className="p-[clamp(1.5rem,3vw,2.5rem)] rounded-2xl bg-[#0e0e0e]/80 border border-white/[0.08] backdrop-blur-sm min-w-0">
+          <div className="h-full p-[clamp(1.5rem,3vw,2.5rem)] rounded-2xl bg-[#0e0e0e]/80 border border-white/[0.08] backdrop-blur-sm min-w-0">
             <h3 className="font-serif text-[clamp(1.25rem,2vw,1.6rem)] text-[#F4F0E9] mb-1">
               Send a Direct Dispatch
             </h3>
