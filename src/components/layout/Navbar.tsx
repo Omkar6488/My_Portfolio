@@ -82,9 +82,9 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
                   <a
                     href={link.href}
                     onClick={(e) => handleScrollTo(e, link.href)}
-                    className={`font-sans text-[clamp(12px,0.82vw,13.5px)] tracking-normal transition-colors duration-200 relative py-1 ${
+                    className={`font-sans font-bold text-[clamp(12px,0.82vw,13.5px)] tracking-normal transition-colors duration-200 relative py-1 ${
                       isActive
-                        ? "text-[#F4F0E9] font-medium"
+                        ? "text-[#F4F0E9]"
                         : "text-[#C2BEB5] hover:text-[#F4F0E9]"
                     }`}
                   >
