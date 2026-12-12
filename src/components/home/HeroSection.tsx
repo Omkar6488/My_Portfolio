@@ -39,8 +39,7 @@ export default function HeroSection({
       <div className="relative w-full max-w-[1862px] mx-auto h-full flex flex-col justify-between flex-1 min-w-0">
         {/* Intermediate Viewport (Tablet / Mobile) Top Metadata Bar — cleared below fixed Navbar */}
         <div className="flex lg:hidden items-center justify-between py-1.5 mt-[clamp(4.25rem,7.5vh,5.25rem)] text-[clamp(9.5px,0.85vw,11.5px)] font-mono tracking-wider sm:tracking-widest text-[#B5B0A6] border-b border-white/[0.05] mb-1 select-none w-full min-w-0">
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#FF510B] shrink-0 shadow-[0_0_6px_rgba(255,81,11,0.6)]" />
+          <div className="flex items-center min-w-0">
             <span className="truncate">
               <span className="sm:hidden">ENGINEER · BUILDER</span>
               <span className="hidden sm:inline">ENGINEER. DEVELOPER. BUILDER.</span>

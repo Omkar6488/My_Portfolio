@@ -71,9 +71,6 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
           <span className="font-serif text-[clamp(1.3rem,1.65vw,1.6rem)] font-medium tracking-tight text-[#F4F0E9] transition-transform duration-200 group-hover:scale-[1.01]">
             Omkar More
           </span>
-          <span className="font-serif text-[clamp(1.3rem,1.65vw,1.6rem)] font-bold text-[#FF510B]">
-            .
-          </span>
         </a>
 
         {/* Desktop Links (Visible on lg+ displays, reflows to menu when space is restricted) */}

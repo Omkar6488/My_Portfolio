@@ -11,9 +11,8 @@ export function HeroMetadataLeft() {
   return (
     <div className="hidden lg:flex flex-col justify-between h-full py-2 z-20 pointer-events-auto select-none min-w-[180px] xl:min-w-[220px] max-w-[240px] xl:max-w-[280px]">
       {/* Upper Left */}
-      <div className="flex items-center gap-2.5">
-        <span className="w-2 h-2 rounded-full bg-[#FF510B] shrink-0 shadow-[0_0_8px_rgba(255,81,11,0.6)]" />
-        <span className="font-mono text-[clamp(11px,0.88vw,13px)] uppercase tracking-[0.22em] text-[#C2BEB5]">
+      <div className="flex items-center">
+        <span className="font-mono text-[clamp(11px,0.88vw,13px)] uppercase tracking-[0.22em] text-[#C2BEB5] whitespace-nowrap">
           ENGINEER. DEVELOPER. BUILDER.
         </span>
       </div>
@@ -73,7 +72,7 @@ export function HeroMetadataRight({
     <div className="hidden lg:flex flex-col justify-between items-end h-full py-2 z-20 pointer-events-auto select-none min-w-[180px] xl:min-w-[220px] max-w-[240px] xl:max-w-[280px]">
       {/* Upper Right */}
       <div className="text-right">
-        <span className="font-mono text-[clamp(11px,0.88vw,13px)] uppercase tracking-[0.22em] text-[#C2BEB5]">
+        <span className="font-mono text-[clamp(11px,0.88vw,13px)] uppercase tracking-[0.22em] text-[#C2BEB5] whitespace-nowrap">
           BASED IN INDIA · THINKING BEYOND
         </span>
       </div>
