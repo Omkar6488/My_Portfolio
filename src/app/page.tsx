@@ -8,6 +8,7 @@ import ProjectsSection from "@/components/sections/ProjectsSection";
 import AboutSection from "@/components/sections/AboutSection";
 import SkillsSection from "@/components/sections/SkillsSection";
 import ExperienceSection from "@/components/sections/ExperienceSection";
+import AchievementsSection from "@/components/sections/AchievementsSection";
 import ContactSection from "@/components/sections/ContactSection";
 import Footer from "@/components/layout/Footer";
 import { useActiveSection } from "@/hooks/useActiveSection";
@@ -18,6 +19,7 @@ export default function Home() {
     "work",
     "about",
     "experience",
+    "achievements",
     "contact",
   ]);
 
@@ -54,10 +56,13 @@ export default function Home() {
           {/* Technical Skills Taxonomy */}
           <SkillsSection />
 
-          {/* Section 04: Industry Work History & Hackathons */}
+          {/* Section 04: Professional Experience & Credentials */}
           <ExperienceSection />
 
-          {/* Section 05: Communication & Credentials */}
+          {/* Section 05: Competitive Achievements & Honors */}
+          <AchievementsSection />
+
+          {/* Section 06: Communication & Credentials */}
           <ContactSection />
         </main>
 

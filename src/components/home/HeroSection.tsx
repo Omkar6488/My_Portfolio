@@ -25,8 +25,9 @@ export default function HeroSection({
     { id: "hero", number: "01", label: "Presence" },
     { id: "work", number: "02", label: "Selected Work" },
     { id: "about", number: "03", label: "Philosophy & Bio" },
-    { id: "experience", number: "04", label: "Experience & Honors" },
-    { id: "contact", number: "05", label: "Connect" },
+    { id: "experience", number: "04", label: "Experience & Credentials" },
+    { id: "achievements", number: "05", label: "Competitive Achievements" },
+    { id: "contact", number: "06", label: "Connect" },
   ];
 
   return (

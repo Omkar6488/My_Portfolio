@@ -42,7 +42,7 @@ export default function ContactSection() {
           <div className="flex items-center gap-2 mb-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#FF510B]" />
             <span className="font-mono text-xs uppercase tracking-[0.22em] text-[#FF510B]">
-              05 / INITIATE CONVERSATION
+              06 / INITIATE CONVERSATION
             </span>
           </div>
           <h2 className="font-serif text-[clamp(1.75rem,4vw,3.25rem)] uppercase tracking-tight text-[#F4F0E9] leading-tight">

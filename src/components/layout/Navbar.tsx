@@ -23,6 +23,7 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
     { label: "Work", href: "#work", id: "work" },
     { label: "About", href: "#about", id: "about" },
     { label: "Experience", href: "#experience", id: "experience" },
+    { label: "Achievements", href: "#achievements", id: "achievements" },
     { label: "Contact", href: "#contact", id: "contact" },
   ];
 
