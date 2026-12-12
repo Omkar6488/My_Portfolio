@@ -42,10 +42,10 @@ export default function AboutSection() {
                 &ldquo;Excellence in action is true mastery — crafting software where the precision of a Sūtra meets the soul of human design.&rdquo;
               </p>
             </blockquote>
-            <p>
+            <p className="text-justify">
               Growing up in Nashik—a city where centuries-old heritage meets modern engineering—shaped how I think about building. I am a Computer Science &amp; Design undergraduate at K.K. Wagh Institute of Engineering Education and Research, maintaining an <span className="text-[#FF510B] font-mono font-medium whitespace-nowrap">8.70 CGPA</span>, with a focus on graph-based retrieval systems (GraphRAG), distributed web architectures, and interactive digital products.
             </p>
-            <p>
+            <p className="text-justify">
               Inspired by the Indian ethos of <span className="text-[#F4F0E9] font-medium">Shilpa</span> (craft) and <span className="text-[#F4F0E9] font-medium">Sūtra</span> (connected knowledge), I treat engineering as both an analytical discipline and a creative art—from building core gameplay systems in C# (Unity) at Anstric Games to modeling legal graphs in Neo4j and shipping full-stack renewable energy platforms.
             </p>
           </div>
