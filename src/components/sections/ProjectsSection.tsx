@@ -57,10 +57,10 @@ export default function ProjectsSection() {
                   {getProjectIcon(idx)}
                 </div>
                 <div className="min-w-0">
-                  <span className="font-mono text-[11px] text-[#A7A7A7] tracking-widest uppercase block truncate">
+                  <span className="font-mono text-[11px] text-[#A7A7A7] tracking-[0.2em] uppercase block mb-1">
                     SYSTEM 0{idx + 1} · {project.year}
                   </span>
-                  <h3 className="font-serif text-[clamp(1.25rem,2vw,1.875rem)] text-[#F4F0E9] group-hover:text-[#FF510B] transition-colors truncate">
+                  <h3 className="font-serif font-bold text-[clamp(1.45rem,2.35vw,2.2rem)] tracking-tight leading-[1.12] text-[#F4F0E9] group-hover:text-[#FF510B] transition-colors duration-300">
                     {project.title}
                   </h3>
                 </div>
