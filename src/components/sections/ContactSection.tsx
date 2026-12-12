@@ -229,7 +229,7 @@ export default function ContactSection() {
                       onChange={(e) =>
                         setFormState({ ...formState, name: e.target.value })
                       }
-                      placeholder="Jane Doe"
+                      placeholder="Omkar More"
                       className="w-full bg-[#141414] border border-white/[0.08] focus:border-[#FF510B] focus:outline-none rounded-xl px-4 py-2.5 sm:py-3 font-mono text-xs text-[#F4F0E9] placeholder:text-[#555] transition-colors"
                     />
                   </div>
@@ -249,7 +249,7 @@ export default function ContactSection() {
                       onChange={(e) =>
                         setFormState({ ...formState, email: e.target.value })
                       }
-                      placeholder="jane@example.com"
+                      placeholder="omkarmore6488@gmail.com"
                       className="w-full bg-[#141414] border border-white/[0.08] focus:border-[#FF510B] focus:outline-none rounded-xl px-4 py-2.5 sm:py-3 font-mono text-xs text-[#F4F0E9] placeholder:text-[#555] transition-colors"
                     />
                   </div>
