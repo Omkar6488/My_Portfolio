@@ -34,14 +34,19 @@ export default function AboutSection() {
         {/* Left Column: Personal Narrative & Engineering Principles */}
         <div className="lg:col-span-6 space-y-8 min-w-0">
           <div className="space-y-5 font-sans text-sm sm:text-base md:text-lg text-[#C4C0B8] leading-relaxed">
-            <p className="font-serif text-[clamp(1.25rem,2vw,1.6rem)] text-[#F4F0E9] italic font-normal">
-              &ldquo;I believe that the most potent systems combine computational rigor with intuitive human design.&rdquo;
+            <blockquote className="border-l-2 border-[#FF510B] pl-4 sm:pl-5 py-1 space-y-2">
+              <span className="block font-mono text-xs sm:text-sm tracking-[0.18em] text-[#FF510B] uppercase">
+                योगः कर्मसु कौशलम् · YOGAḤ KARMASU KAUŚALAM
+              </span>
+              <p className="font-serif text-[clamp(1.25rem,2vw,1.6rem)] text-[#F4F0E9] italic font-normal leading-snug">
+                &ldquo;Excellence in action is true mastery — crafting software where the precision of a Sūtra meets the soul of human design.&rdquo;
+              </p>
+            </blockquote>
+            <p>
+              Growing up in Nashik—a city where centuries-old heritage meets modern engineering—shaped how I think about building. I am a Computer Science &amp; Design undergraduate at K.K. Wagh Institute of Engineering Education and Research, maintaining an <span className="text-[#FF510B] font-mono font-medium">8.70 CGPA</span>, with a focus on graph-based retrieval systems (GraphRAG), distributed web architectures, and interactive digital products.
             </p>
             <p>
-              I am a Computer Science & Design undergraduate at K.K. Wagh Institute of Engineering Education and Research, Nashik, maintaining an <span className="text-[#FF510B] font-mono font-medium">8.70 CGPA</span>. My technical work focuses on graph-based retrieval systems (GraphRAG), distributed web systems, and interactive digital products.
-            </p>
-            <p>
-              From engineering gameplay mechanics and collision systems in C# (Unity) during my game development internship at Anstric Games, to modeling complex legal relationships in Neo4j and building full-stack renewable energy management dashboards, I approach software as both an analytical discipline and a creative craft.
+              Inspired by the Indian ethos of <span className="text-[#F4F0E9] font-medium">Shilpa</span> (craft) and <span className="text-[#F4F0E9] font-medium">Sūtra</span> (connected knowledge), I treat engineering as both an analytical discipline and a creative art—from building core gameplay systems in C# (Unity) at Anstric Games to modeling legal graphs in Neo4j and shipping full-stack renewable energy platforms.
             </p>
           </div>
 
