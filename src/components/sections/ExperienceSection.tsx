@@ -30,10 +30,10 @@ export default function ExperienceSection() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)]">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-[clamp(2rem,4vw,3.5rem)] items-stretch">
         {/* Left Column: Studio Internship */}
-        <div className="lg:col-span-7 space-y-6 min-w-0">
-          <div className="flex items-center gap-2 mb-2">
+        <div className="lg:col-span-7 flex flex-col gap-6 min-w-0">
+          <div className="flex items-center gap-2">
             <Briefcase className="w-5 h-5 text-[#FF510B] shrink-0" />
             <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-[#F4F0E9]">
               PROFESSIONAL WORK HISTORY
@@ -43,40 +43,60 @@ export default function ExperienceSection() {
           {experience.map((exp, idx) => (
             <div
               key={idx}
-              className="p-[clamp(1.25rem,2.5vw,2rem)] rounded-2xl bg-[#0e0e0e]/80 border border-white/[0.08] hover:border-[#FF510B]/50 transition-all duration-300 min-w-0"
+              className="flex-1 flex flex-col justify-between p-[clamp(1.25rem,2.5vw,2rem)] rounded-2xl bg-[#0e0e0e]/80 border border-white/[0.08] hover:border-[#FF510B]/50 transition-all duration-300 min-w-0"
             >
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-4 border-b border-white/[0.06] gap-2">
-                <div className="min-w-0">
-                  <h4 className="font-serif text-[clamp(1.25rem,2vw,1.6rem)] text-[#F4F0E9] truncate">
-                    {exp.role}
-                  </h4>
-                  <p className="text-xs sm:text-sm text-[#FF510B] font-mono mt-0.5">
-                    {exp.company} · {exp.location}
-                  </p>
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-5 border-b border-white/[0.06] gap-2">
+                  <div className="min-w-0">
+                    <h4 className="font-serif font-bold text-[clamp(1.35rem,2vw,1.75rem)] text-[#F4F0E9] truncate">
+                      {exp.role}
+                    </h4>
+                    <p className="text-xs sm:text-sm text-[#FF510B] font-mono mt-0.5">
+                      {exp.company} · {exp.location}
+                    </p>
+                  </div>
+                  <div className="text-left sm:text-right shrink-0">
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#161616] border border-white/[0.08] font-mono text-[11px] sm:text-xs text-[#A7A7A7]">
+                      {exp.period}
+                    </span>
+                  </div>
                 </div>
-                <div className="text-left sm:text-right shrink-0">
-                  <span className="inline-block px-3 py-1 rounded-full bg-[#161616] border border-white/[0.08] font-mono text-[11px] sm:text-xs text-[#A7A7A7]">
-                    {exp.period}
-                  </span>
-                </div>
+
+                <ul className="space-y-3.5 font-sans text-sm sm:text-base text-[#C4C0B8] leading-relaxed">
+                  {exp.bullets.map((bullet, bIdx) => (
+                    <li key={bIdx} className="flex items-start gap-2.5">
+                      <span className="text-[#FF510B] mt-1.5 text-xs shrink-0">◆</span>
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
 
-              <ul className="space-y-3 font-sans text-sm sm:text-base text-[#C4C0B8]">
-                {exp.bullets.map((bullet, bIdx) => (
-                  <li key={bIdx} className="flex items-start gap-2.5">
-                    <span className="text-[#FF510B] mt-1.5 text-xs shrink-0">◆</span>
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
+              {/* Footer Tags: Production Focus & Stack */}
+              <div className="pt-5 mt-6 border-t border-white/[0.06] flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap gap-2">
+                  {["Unity Engine", "C#", "Gameplay Systems", "Team Production", "Git"].map(
+                    (tag) => (
+                      <span
+                        key={tag}
+                        className="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#161616] text-[#A7A7A7] border border-white/[0.06]"
+                      >
+                        {tag}
+                      </span>
+                    )
+                  )}
+                </div>
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[#FF510B]">
+                  {exp.type}
+                </span>
+              </div>
             </div>
           ))}
-
         </div>
 
         {/* Right Column: Verified Certifications */}
-        <div className="lg:col-span-5 space-y-6 min-w-0">
-          <div className="flex items-center gap-2 mb-2">
+        <div className="lg:col-span-5 flex flex-col gap-6 min-w-0">
+          <div className="flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-[#FF510B] shrink-0" />
             <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-[#F4F0E9]">
               VERIFIED CERTIFICATIONS
