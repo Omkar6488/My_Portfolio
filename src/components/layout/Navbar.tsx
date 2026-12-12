@@ -24,7 +24,6 @@ export default function Navbar({ activeSection = "hero" }: NavbarProps) {
     { label: "About", href: "#about", id: "about" },
     { label: "Experience", href: "#experience", id: "experience" },
     { label: "Achievements", href: "#achievements", id: "achievements" },
-    { label: "Contact", href: "#contact", id: "contact" },
   ];
 
   const handleScrollTo = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {

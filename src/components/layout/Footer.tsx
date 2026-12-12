@@ -15,11 +15,6 @@ export default function Footer() {
           <span>© 2026 OMKAR MORE. ALL RIGHTS RESERVED.</span>
         </div>
 
-        {/* Center: System & Location Note */}
-        <div className="text-center text-[#555] uppercase text-[10px] tracking-[0.2em] hidden sm:block">
-          NASHIK, INDIA · NEXT.JS · TYPESCRIPT · TAILWIND CSS
-        </div>
-
         {/* Right: Back to Top */}
         <button
           type="button"
