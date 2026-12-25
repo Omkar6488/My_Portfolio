@@ -100,7 +100,7 @@ export const portfolioData: PortfolioData = {
       institution: "K.K Wagh Institute Of Engineering Education and Research, Nashik",
       degree: "BTech in Computer Science & Design",
       period: "2023 – 2027",
-      score: "CGPA: 8.70",
+      score: "CGPA: 8.80",
     },
     {
       institution: "G.E.S. H.A.L. High School & Jr College, Nashik",
